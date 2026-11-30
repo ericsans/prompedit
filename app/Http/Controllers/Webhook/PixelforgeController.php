@@ -88,7 +88,7 @@ class PixelforgeController
                 'rate_output_tokens' => $rates['output_tokens'] ?? 0,
                 'rate_reasoning_tokens' => $rates['reasoning_tokens'] ?? 0,
                 'rate_total' => $rateTotal,
-                'completed_at' => $data['completed_at'] ?? now(),
+                'completed_at' => $data['completed_at'],
             ]);
         });
 
